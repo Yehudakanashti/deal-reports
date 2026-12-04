@@ -1,0 +1,210 @@
+<!doctype html><html dir=rtl lang=he><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>מבצעי KSP 04.12.2026</title>
+<style>
+body{font-family:Arial,sans-serif;margin:12px}
+
+#swatch{margin:16px 0 20px;padding:12px 14px;border:1px solid #c5d4e8;border-radius:12px;background:#f4f8fc}
+#swatch .swhead h3{margin:0 0 4px;font-size:1.15rem}
+#swatch .swsub{margin:0 0 10px;color:#456;font-size:.92rem}
+#swatch .swbody{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+#swatch .swcat{background:#fff;border-radius:8px;padding:8px 10px;border:1px solid #dde6f0}
+#swatch .swcat h4{margin:0 0 6px;font-size:1rem;color:#0e467a}
+#swatch .swcat ol{margin:0;padding-inline-start:1.2em}
+#swatch .swcat li{margin:4px 0;line-height:1.35}
+#swatch .swlow{display:inline-block;margin-inline-start:4px;padding:0 6px;border-radius:999px;background:#dbeafe;color:#1e3a8a;font-size:.78rem}
+#swatch .swstore{display:inline-block;margin-inline-start:4px;padding:0 6px;border-radius:999px;background:#ede9fe;color:#4c1d95;font-size:.78rem}
+#swatch .swnote{display:inline-block;margin-inline-start:4px;padding:0 6px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:.78rem}
+#swatch .swcheap{display:inline-block;margin-inline-start:4px;padding:0 6px;border-radius:999px;background:#dcfce7;color:#14532d;font-size:.78rem}
+#swatch .swcheap a{color:#14532d}
+#swatch .swempty{margin:0;color:#888;font-size:.9rem}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ccc;padding:4px 6px;vertical-align:top}th{background:#eee;cursor:pointer;user-select:none;position:relative;box-sizing:border-box}
+th .rz{position:absolute;top:0;bottom:0;inset-inline-end:0;width:8px;cursor:col-resize;touch-action:none;z-index:2}th .rz:hover{background:rgba(0,0,0,.15)}
+#tools{margin:4px}#tools label{display:inline;white-space:nowrap}#tools button{margin-inline-start:4px}#isl{vertical-align:middle;width:160px}
+fieldset{display:inline-block;vertical-align:top;margin:4px;padding:6px 10px}legend{font-weight:bold}
+#mdf label,#prf label{display:inline;white-space:nowrap}#prf label{margin-inline-end:10px}#md,#pmin,#pmax{vertical-align:middle}.noimg{font-size:11px;color:#999;text-decoration:none}
+.opts{max-height:230px;overflow:auto}label{display:block;white-space:nowrap}
+.gbtn{font-size:12px;margin:0 0 4px 4px}th.im,td.im{box-sizing:border-box;width:var(--imw,72px);min-width:var(--imw,72px);max-width:var(--imw,72px);padding:4px;text-align:center}
+#nwf small{display:block;color:#555;margin-top:4px}
+#nwmode button{font-size:15px;font-weight:bold;padding:5px 14px;cursor:pointer;border:1px solid #90a4ae;background:#f5f5f5;color:#111}
+#nwmode button.on{background:#1565c0;border-color:#0d47a1;color:#fff}.nb{display:inline-block;background:#d32f2f;color:#fff;border-radius:4px;padding:0 5px;margin-inline-end:5px;font-size:12px;font-weight:bold;white-space:nowrap}.nb.pr{background:#ef6c00}
+#wn{border:2px solid #1565c0;border-radius:8px;padding:10px 12px;margin:8px 0 12px;background:#f3f8ff}
+#wn h3{margin:0;display:inline-block;font-size:19px;color:#0d47a1}.wnts{font-size:13px;color:#444;margin-inline-start:10px;white-space:nowrap}
+.chips{margin:8px 0 2px}.chip{display:inline-block;background:#fff;border:1px solid #bbd4ef;border-radius:999px;padding:3px 10px;margin:0 0 5px 6px;font-size:14px;white-space:nowrap}
+.chip b{font-size:16px}.dl{font-size:12px;font-weight:bold;margin-inline-start:5px;font-style:normal}
+.dl.up{color:#2e7d32}.dl.dn{color:#c62828}.dl.eq{color:#999}
+.wnsub{margin:5px 0;font-size:13px;color:#444}.wnnone{background:#fff8e1;border:1px solid #ffe082;border-radius:6px;padding:7px 9px;font-size:14px;margin:7px 0}
+.cards{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
+.card{flex:1 1 270px;max-width:430px;border:1px solid #cfe0f3;border-radius:6px;background:#fff;padding:6px 9px;text-decoration:none;color:#111}
+.card:hover{background:#e8f1ff}.cn{display:block;font-weight:bold;font-size:13px;line-height:1.35}
+.cp{display:block;font-size:13px;color:#333;margin-top:4px}.cp b{color:#c62828}
+.cb{display:inline-block;background:#d32f2f;color:#fff;border-radius:4px;padding:0 5px;font-size:11px;font-weight:bold}.cb.pr{background:#ef6c00}
+.wnbtn{margin-top:6px}#wn button{margin-inline-end:6px;font-size:14px;padding:4px 12px;cursor:pointer}
+@media (max-width:800px){.wnts{display:block;margin:4px 0 0 0;white-space:normal}.card{flex:1 1 100%;max-width:none}}
+.wadd{display:inline-block;margin-inline-start:6px;padding:0 4px;font-size:11px;line-height:1.5;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:4px;text-decoration:none;white-space:nowrap;cursor:pointer}.wadd:hover{background:#fef3c7}
+#wtoast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:9;max-width:92vw;background:#1f2937;color:#fff;padding:8px 14px;border-radius:8px;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.3)}#wtoast a{color:#fde68a}
+td.im img{display:block;width:100%;height:auto;max-width:none;aspect-ratio:1/1;object-fit:contain}#cnt{font-size:18px;margin-inline-start:8px}tr[hidden],label[hidden]{display:none}
+</style>
+<h2>ירידות מחיר ב-KSP (30%+; מותגי בית חכם מוכרים 20%+) – 04.12.2026</h2><p>🟢 הנחה של 50%+ · 🔵 הנחה נדירה · (בלאק פריידי: כל מבצע נבדק מול ההיסטוריה שלנו; מבצעים שכבר היו באותו מחיר אצלנו מוסתרים, 🟢/🔵 רק למי שנמוך מההיסטוריה) · מחיר קבוע = אותו מחיר ואותה הנחה 5 ימים ומעלה · חדש = לא הופיע בדוח הקודם, או שהמחיר שלו השתנה (מוצג המחיר הקודם)</p>
+<section id=wn><div class=wnhead><h3>מה חדש היום</h3><span class=wnts>🕐 עודכן לאחרונה: 04.12.2026 05:50 (שעון ישראל)</span></div><div class=chips><span class=chip><b>21</b> פריטים<i class="dl dn">▼-33</i></span><span class=chip><b>1</b> 🟢 50%+<i class="dl dn">▼-2</i></span><span class=chip><b>4</b> 🔵 שפל/נדיר<i class="dl dn">▼-6</i></span><span class=chip><b>9</b> חדשים<i class="dl dn">▼-3</i></span><span class=chip><b>0</b> שינוי מחיר<i class="dl dn">▼-1</i></span></div><p class=wnsub>המספר הקטן ליד כל נתון = השינוי לעומת הדוח של 03.12.2026.</p><p class=wnsub><b>9 חדשים מתוך 21</b> פריטים בדוח (9 חדשים · 0 שינוי מחיר). · אפשר לעבור בין הכל לחדשים בכפתורי התצוגה. הבולטים שבהם:</p><div class=cards><a class=card href="https://ksp.co.il/web/item/357440" target=_blank rel=noopener><span class=cn>🟢🔵 שואב אבק חבית יבש 15 ליטר Dewalt DXV15A 600W</span><span class=cp>₪499 ← <b>₪199</b> <b>(−60.1%)</b> <span class="cb">חדש</span></span></a><a class=card href="https://ksp.co.il/web/item/429229" target=_blank rel=noopener><span class=cn>🔵 מכונת ברד וגלידה מקצועית 1.8 ליטר Aiwa Pro - אפור</span><span class=cp>₪745 ← <b>₪399</b> <b>(−46.4%)</b> <span class="cb">חדש</span></span></a><a class=card href="https://ksp.co.il/web/item/425684" target=_blank rel=noopener><span class=cn>🔵 מכונת כביסה פתח חזית 8 ק"ג Crown CRKWM20058</span><span class=cp>₪1,290 ← <b>₪799</b> <b>(−38.1%)</b> <span class="cb">חדש</span></span></a><a class=card href="https://ksp.co.il/web/item/308948" target=_blank rel=noopener><span class=cn>שמפו טיפולי נגד קשקשים Nature Nut 400 מ"ל</span><span class=cp>₪54 ← <b>₪32</b> <b>(−40.7%)</b> <span class="cb">חדש</span></span></a><a class=card href="https://ksp.co.il/web/item/401657" target=_blank rel=noopener><span class=cn>גוף תאורה צמוד תקרה 36W מוגן מים IP54 40 ס"מ Eurolux PURE - לבן</span><span class=cp>₪99 ← <b>₪61</b> <b>(−38.4%)</b> <span class="cb">חדש</span></span></a><a class=card href="https://ksp.co.il/web/item/288907" target=_blank rel=noopener><span class=cn>זוג בוקים 3 טון Kasco</span><span class=cp>₪179 ← <b>₪115</b> <b>(−35.8%)</b> <span class="cb">חדש</span></span></a></div><div class=wnbtn><button type=button id=wnonly>הצג רק את החדשים</button><button type=button id=wnall>הצג הכל / אפס סינון</button></div></section><section id=swatch><div class=swhead><h3>במעקב קנייה: מטהר אוויר · מדפסת · סטריליזטור · חלוק מחומם</h3><p class=swsub>הפריטים הזולים/המשתלמים ביותר מתוך הסריקה — גם מתחת לסף 30%. המחירים נשמרים להיסטוריה בכל ריצה.</p></div><div class=swbody><div class=swcat><h4>מטהר אוויר</h4><ol><li><a href="https://ksp.co.il/web/item/444934" target=_blank rel=noopener>סופח לחות עוצמתי ומשפר איכות אוויר Black+Decker BXDH12E 240W - צבע לבן - שנתיים אחריות על-ידי היבואן הרשמי</a> — ₪990 ← <b>₪566</b> <b>(−42.8%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li><li><a href="https://ksp.co.il/web/item/419182" target=_blank rel=noopener>מטהר אוויר וסופח לחות עוצמתי ושקט 3-ב-1 עם מסנן HEPA 13 לנטרול ריחות וייבוש כביסה דגם - BXDH20E מבית Black+Decker - שנתיים אחריות יבואן רשמי</a> — ₪1390 ← <b>₪1070</b> <b>(−23%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li><li><a href="https://ksp.co.il/web/item/413722" target=_blank rel=noopener>סופג לחות חכם Smarter D05-01 - צבע שחור אפור</a> — ₪499 ← <b>₪449</b> <b>(−10%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li></ol></div><div class=swcat><h4>מדפסת</h4><ol><li><a href="https://ksp.co.il/web/item/400510" target=_blank rel=noopener>מדפסת תמונות אלחוטית ניידת Xiaomi Mi Portable Photo Printer 1S - צבע לבן</a> — ₪295 ← <b>₪230</b> <b>(−22%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li><li><a href="https://ksp.co.il/web/item/491125" target=_blank rel=noopener>מארז 5 גלילי נייר טרמי מבית Target Toys</a> — ₪39 ← <b>₪33</b> <b>(−15.4%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li><li><a href="https://ksp.co.il/web/item/247570" target=_blank rel=noopener>מדפסת תוויות Printech E1000PRO כולל סרט שחור על לבן 8 מטר</a> — ₪199 ← <b>₪169</b> <b>(−15.1%)</b> <span class=swlow>שפל בהיסטוריה שלנו</span></li></ol></div><div class=swcat><h4>סטריליזטור</h4><p class=swempty>אין פריטים מהסריקה הזו בקטגוריה.</p></div><div class=swcat><h4>חלוק מחומם</h4><p class=swempty>אין פריטים מהסריקה הזו בקטגוריה.</p></div></div></section>
+<div id=filters></div>
+<fieldset id=mdf><legend>הנחה מינימלית</legend><label for=md>הצג רק הנחה של <input id=md type=number min=0 max=100 step=1 value=30 style="width:60px">% ומעלה</label></fieldset>
+<fieldset id=prf><legend>מחיר נוכחי ₪</legend><label for=pmin>מחיר מינימום ₪ <input id=pmin type=number min=0 step=any inputmode=decimal placeholder="ללא" style="width:80px"></label> <label for=pmax>מחיר מקסימום ₪ <input id=pmax type=number min=0 step=any inputmode=decimal placeholder="ללא" style="width:80px"></label></fieldset><fieldset id=nwf><legend>תצוגה</legend><div id=nwmode role=group aria-label="תצוגה"><button type=button data-mode=all class=on>הכל (21)</button><button type=button data-mode=new>חדשים (9)</button></div><small>9 חדשים · 0 שינוי מחיר · לעומת הדוח של 03.12.2026</small></fieldset>
+<div id=tools><button type=button id=nwfirst>חדשים קודם</button><button type=button id=rwreset>איפוס רוחב עמודות</button><span id=imctl hidden> <label>גודל תמונה <input id=isl type=range min=40 max=400 step=10 value=70></label><button type=button data-px=64>קטן</button><button type=button data-px=140>בינוני</button><button type=button data-px=260>גדול</button></span></div>
+<fieldset><legend>חיפוש</legend><input id=q type=search placeholder="שם, מותג, דגם..." style="width:220px"></fieldset>
+<b id=cnt aria-live=polite></b>
+<table><thead><tr id=hd></tr></thead><tbody id=tb></tbody></table>
+<script>
+const R=[{"s": "KSP", "id": "308948", "c": "מבצעים והנחות", "n": "שמפו טיפולי נגד קשקשים Nature Nut 400 מ\"ל", "brand": "Nature", "model": "", "b": 54.0, "a": 32.0, "d": 40.7, "flags": "", "vh": "−3% מהחציון 30י׳ (₪33) · שפל קודם ₪32", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/308948", "img": "https://ksp.co.il/shop/items/308948.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": "img/ksp/308948.webp"}, {"s": "KSP", "id": "288907", "c": "מבצעים והנחות", "n": "זוג בוקים 3 טון Kasco", "brand": "KASCO", "model": "", "b": 179.0, "a": 115.0, "d": 35.8, "flags": "", "vh": "אין היסטוריה אצלנו – ההנחה לפי האתר", "vhk": "אין היסטוריה", "u": "https://ksp.co.il/web/item/288907", "img": "https://ksp.co.il/shop/items/288907.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": ""}, {"s": "KSP", "id": "244702", "c": "מבצעים והנחות", "n": "10 סוללות כפתור AG10 לא נטענות Camelion 1.5V Alkaline", "brand": "Camelion", "model": "AG10", "b": 15.0, "a": 10.0, "d": 33.3, "flags": "", "vh": "לא נמוך מההיסטוריה שלנו (חציון 30י׳ ₪10, 2 ימים)", "vhk": "לא נמוך מההיסטוריה (עדות קצרה)", "u": "https://ksp.co.il/web/item/244702", "img": "https://ksp.co.il/shop/items/244702.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": "img/ksp/244702.webp"}, {"s": "KSP", "id": "28415", "c": "מבצעים והנחות", "n": "ידית הילוכים להגאים Logitech Driving Force G29 / G923 / G920", "brand": "Logitech", "model": "G920", "b": 249.0, "a": 169.0, "d": 32.1, "flags": "", "vh": "אין היסטוריה אצלנו – ההנחה לפי האתר", "vhk": "אין היסטוריה", "u": "https://ksp.co.il/web/item/28415", "img": "https://ksp.co.il/shop/items/28415.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": ""}, {"s": "KSP", "id": "235966", "c": "מבצעים והנחות", "n": "מפצל ביתי 3 שקעים 1 מטר עם מפסק Saco", "brand": "Saco", "model": "", "b": 19.0, "a": 13.0, "d": 31.6, "flags": "", "vh": "לא נמוך מההיסטוריה שלנו (חציון 30י׳ ₪13, 2 ימים)", "vhk": "לא נמוך מההיסטוריה (עדות קצרה)", "u": "https://ksp.co.il/web/item/235966", "img": "https://ksp.co.il/shop/items/235966.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": ""}, {"s": "KSP", "id": "357440", "c": "מוצרי חשמל", "n": "שואב אבק חבית יבש 15 ליטר Dewalt DXV15A 600W", "brand": "DeWalt", "model": "DXV15A", "b": 499.0, "a": 199.0, "d": 60.1, "flags": "🟢🔵", "vh": "−33.4% מהחציון 30י׳ (₪299) · שפל קודם ₪199", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/357440", "img": "https://ksp.co.il/shop/items/357440.jpg?v=5", "fx": "מבצע רגיל", "nw": "חדש", "nwk": "new", "th": "img/ksp/357440.webp"}, {"s": "KSP", "id": "429229", "c": "מוצרי חשמל", "n": "מכונת ברד וגלידה מקצועית 1.8 ליטר Aiwa Pro - אפור", "brand": "Aiwa", "model": "", "b": 745.0, "a": 399.0, "d": 46.4, "flags": "🔵 מחיר קבוע", "vh": "−11.1% מהחציון 30י׳ (₪449) · שפל קודם ₪399", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/429229", "img": "https://ksp.co.il/shop/items/429229.jpg?v=5", "fx": "מחיר קבוע", "nw": "חדש", "nwk": "new", "th": "img/ksp/429229.webp"}, {"s": "KSP", "id": "425684", "c": "מוצרי חשמל", "n": "מכונת כביסה פתח חזית 8 ק\"ג Crown CRKWM20058", "brand": "Crown", "model": "CRKWM20058", "b": 1290.0, "a": 799.0, "d": 38.1, "flags": "🔵 מחיר קבוע", "vh": "−4.8% מהחציון 30י׳ (₪839) · שפל קודם ₪799", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/425684", "img": "https://ksp.co.il/shop/items/425684.jpg?v=5", "fx": "מחיר קבוע", "nw": "חדש", "nwk": "new", "th": "img/ksp/425684.webp"}, {"s": "KSP", "id": "450352", "c": "מצלמות ופעמונים", "n": "מצלמת אבטחה אלחוטית עם 2 עדשות TP-Link Tapo Pan / Tilt C545D - לבן", "brand": "TP-Link", "model": "C545D", "b": 341.0, "a": 219.0, "d": 35.8, "flags": "🔵", "vh": "−4.4% מהחציון 30י׳ (₪229) · שפל קודם ₪219", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/450352", "img": "https://ksp.co.il/shop/items/450352.jpg?v=5", "fx": "מבצע רגיל", "nw": "", "nwk": "", "th": "img/ksp/450352.webp"}, {"s": "KSP", "id": "465477", "c": "מצלמות ופעמונים", "n": "מצלמת אבטחה ביתית Reolink E1 Zoom V2 5MP - לבן", "brand": "Reolink", "model": "", "b": 469.0, "a": 328.0, "d": 30.1, "flags": "", "vh": "לא נמוך מההיסטוריה שלנו (חציון 30י׳ ₪328, 2 ימים)", "vhk": "לא נמוך מההיסטוריה (עדות קצרה)", "u": "https://ksp.co.il/web/item/465477", "img": "https://ksp.co.il/shop/items/465477.jpg?v=5", "fx": "מבצע רגיל", "nw": "", "nwk": "", "th": ""}, {"s": "KSP", "id": "299006", "c": "תאורה", "n": "צמוד תקרה עגול 40 ס\"מ Semicom AMIGO 36W - שחור", "brand": "Semicom", "model": "AMIGO", "b": 99.0, "a": 56.0, "d": 43.4, "flags": " מחיר קבוע", "vh": "−3.4% מהחציון 30י׳ (₪58) · שפל קודם ₪56", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/299006", "img": "https://ksp.co.il/shop/items/299006.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/299006.webp"}, {"s": "KSP", "id": "392421", "c": "תאורה", "n": "צמוד קיר / תקרה עגול 40W קוטר 50 ס\"מ ARENA Eurolux - לבן", "brand": "Eurolux", "model": "ARENA", "b": 169.0, "a": 100.0, "d": 40.8, "flags": " מחיר קבוע", "vh": "−6.5% מהחציון 30י׳ (₪107) · שפל קודם ₪100", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/392421", "img": "https://ksp.co.il/shop/items/392421.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/392421.webp"}, {"s": "KSP", "id": "240381", "c": "תאורה", "n": "פלפון לד עגול 30 ס\"מ Semicom Spinner 25W גוון אור מתכוונן CCT 3000K-4000K-5000K - לבן", "brand": "Semicom", "model": "", "b": 79.0, "a": 47.0, "d": 40.5, "flags": " מחיר קבוע", "vh": "−4.1% מהחציון 30י׳ (₪49) · שפל קודם ₪47", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/240381", "img": "https://ksp.co.il/shop/items/240381.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/240381.webp"}, {"s": "KSP", "id": "401658", "c": "תאורה", "n": "גוף תאורה צמוד תקרה 24W מוגן מים IP54 30 ס\"מ Eurolux PURE - לבן", "brand": "Eurolux", "model": "PURE", "b": 69.0, "a": 42.0, "d": 39.1, "flags": " מחיר קבוע", "vh": "−6.7% מהחציון 30י׳ (₪45) · שפל קודם ₪42", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/401658", "img": "https://ksp.co.il/shop/items/401658.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/401658.webp"}, {"s": "KSP", "id": "392441", "c": "תאורה", "n": "צמוד קיר / תקרה עגול 18W קוטר 22.4 ס\"מ מוגן מים IP44 Eurolux - לבן", "brand": "Eurolux", "model": "IP44", "b": 49.0, "a": 30.0, "d": 38.8, "flags": " מחיר קבוע", "vh": "−6.2% מהחציון 30י׳ (₪32) · שפל קודם ₪30", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/392441", "img": "https://ksp.co.il/shop/items/392441.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/392441.webp"}, {"s": "KSP", "id": "401657", "c": "תאורה", "n": "גוף תאורה צמוד תקרה 36W מוגן מים IP54 40 ס\"מ Eurolux PURE - לבן", "brand": "Eurolux", "model": "PURE", "b": 99.0, "a": 61.0, "d": 38.4, "flags": " מחיר קבוע", "vh": "−7.6% מהחציון 30י׳ (₪66) · שפל קודם ₪61", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/401657", "img": "https://ksp.co.il/shop/items/401657.jpg?v=5", "fx": "מחיר קבוע", "nw": "חדש", "nwk": "new", "th": "img/ksp/401657.webp"}, {"s": "KSP", "id": "423864", "c": "תאורה", "n": "מנורה צמודת תקרה עגולה Lumitec 6W - גוון אור CCT 3000K/4000K / 6500K - לבן", "brand": "Lumitec", "model": "", "b": 25.0, "a": 16.0, "d": 36.0, "flags": " מחיר קבוע", "vh": "−3% מהחציון 30י׳ (₪16.5) · שפל קודם ₪16", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/423864", "img": "https://ksp.co.il/shop/items/423864.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/423864.webp"}, {"s": "KSP", "id": "430609", "c": "תאורה", "n": "מנורת לילה LED עם חיישן יום / לילה Eurolux 0.4W - לבן - גוון אור 3000K", "brand": "Eurolux", "model": "", "b": 25.0, "a": 16.0, "d": 36.0, "flags": " מחיר קבוע", "vh": "−3% מהחציון 30י׳ (₪16.5) · שפל קודם ₪16", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/430609", "img": "https://ksp.co.il/shop/items/430609.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/430609.webp"}, {"s": "KSP", "id": "430612", "c": "תאורה", "n": "מיני מנורת לילה LED עם חיישן יום / לילה Eurolux 0.2W - לבן - גוון אור 3000K", "brand": "Eurolux", "model": "", "b": 25.0, "a": 16.0, "d": 36.0, "flags": " מחיר קבוע", "vh": "−5.9% מהחציון 30י׳ (₪17) · שפל קודם ₪16", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/430612", "img": "https://ksp.co.il/shop/items/430612.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/430612.webp"}, {"s": "KSP", "id": "493775", "c": "תאורה", "n": "מיני מנורת לילה LED עם חיישן יום ולילה Eurolux ‏0.2W – צבע לבן – גוון אור 4000K", "brand": "Eurolux", "model": "", "b": 25.0, "a": 16.0, "d": 36.0, "flags": " מחיר קבוע", "vh": "−3% מהחציון 30י׳ (₪16.5) · שפל קודם ₪16", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/493775", "img": "https://ksp.co.il/shop/items/493775.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/493775.webp"}, {"s": "KSP", "id": "505007", "c": "תינוקות", "n": "מגבונים לחים Pampers Premium 99% מים (18×60)", "brand": "Pampers", "model": "", "b": 199.0, "a": 129.0, "d": 35.2, "flags": " מחיר קבוע", "vh": "−6.5% מהחציון 30י׳ (₪138) · שפל קודם ₪129", "vhk": "נמוך מההיסטוריה שלנו", "u": "https://ksp.co.il/web/item/505007", "img": "https://ksp.co.il/shop/items/505007.jpg?v=5", "fx": "מחיר קבוע", "nw": "", "nwk": "", "th": "img/ksp/505007.webp"}];const CFG={"cols": [["img", "תמונה", "img"], ["c", "קטגוריה", "text"], ["n", "שם", "text"], ["brand", "מותג", "text"], ["model", "דגם", "text"], ["b", "מחיר לפני", "num"], ["a", "מחיר אחרי", "num"], ["d", "% הנחה", "pct"], ["vh", "מול ההיסטוריה שלנו", "text"], ["flags", "סימון", "text"], ["u", "קישור", "link"]], "filters": [["c", "קטגוריה"], ["brand", "מותג"], ["fx", "מחיר קבוע"], ["vhk", "אימות מול ההיסטוריה שלנו"]], "pk": "d", "ak": "a", "nk": "n", "md": 30, "wk": "n"};
+const N=v=>String(v??'').normalize('NFC').trim();
+const LK=(CFG.cols.find(c=>c[2]==='link')||[])[0];
+// 09.11.2026: two-button mode toggle (#nwmode) replaces the old 'רק חדש' checkbox: 'הכל' (default) / 'חדשים',
+// both showing live counts. NWM is ANDed into the filter base exactly like the old onlynew.checked was.
+const nwmode=document.getElementById('nwmode');let NWM='all';
+const NW_TOT=R.reduce((s,r)=>s+(r.nw?1:0),0);
+function setNW(m){NWM=m;if(nwmode)nwmode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));}
+if(nwmode)nwmode.querySelectorAll('button').forEach(b=>b.onclick=()=>{setNW(b.dataset.mode);draw();});
+const qbox=document.getElementById('q');const TXT=R.map(r=>Object.entries(r).filter(([k])=>k!=='th').map(([k,v])=>N(v)).join(' ').toLowerCase());
+const tb=document.getElementById('tb'),hd=document.getElementById('hd'),cnt=document.getElementById('cnt'),md=document.getElementById('md');
+// price filter (28.10.2026): current price (CFG.ak) between מחיר מינימום / מחיר מקסימום (either may be blank). ANDed with everything else and
+// part of the cascade base (see draw). Text prices such as '€16.80' are parsed numerically; a row without a price fails a set bound.
+const pmin=document.getElementById('pmin'),pmax=document.getElementById('pmax');
+const PV=R.map(r=>{const v=parseFloat(String(r[CFG.ak]??'').replace(/[^\d.\-]/g,''));return isNaN(v)?null:v;});
+function priceOk(i){const lo=parseFloat(pmin.value),hi=parseFloat(pmax.value);if(isNaN(lo)&&isNaN(hi))return true;const v=PV[i];
+  return v!=null&&(isNaN(lo)||v>=lo)&&(isNaN(hi)||v<=hi);}
+// 20.11.2026 '⭐ הוסף למעקב קבוע': copy 'מעקב: <store> <id> <url> <name>' (primary); the link itself is a mailto: with the same line (fallback)
+const WMT='mailto:yehuda-deals@mail.grokbot.com',WEM=WMT.slice(7),WLBL='⭐ הוסף למעקב קבוע';
+function wurl(r){return String((LK&&r[LK])||r.u||r.url||'').trim();}
+function wid(r,u){const v=String(r.id??r.asin??r.ASIN??r.sku??'').trim();if(v)return v;
+  const m=u.match(/\/(?:dp|gp\/product)\/([A-Za-z0-9]{10})/);if(m)return m[1].toUpperCase();const k=u.match(/\/web\/item\/(\d+)/);return k?k[1]:'-';}
+function wline(r){const u=wurl(r);const st=(String(r.s??r.store??'').trim()||(u.match(/^https?:\/\/(?:www\.)?([^\/]+)/i)||[])[1]||'-').replace(/\s+/g,'_');
+  return ('מעקב: '+st+' '+wid(r,u)+' '+(u||'-')+' '+String(r.n??r[CFG.wk]??'').replace(/\s+/g,' ').trim()).trim();}
+function wadd(r){const a=document.createElement('a');a.className='wadd';a.textContent=WLBL;const t=wline(r);a.dataset.w=t;
+  a.href=WMT+'?subject='+encodeURIComponent('מעקב')+'&body='+encodeURIComponent(t);a.title='העתקת שורת מעקב (או שליחה במייל)';return a;}
+function wtoast(ok,a){let el=document.getElementById('wtoast');if(!el){el=document.createElement('div');el.id='wtoast';el.setAttribute('role','status');document.body.appendChild(el);}
+  el.textContent=ok?'הטקסט הועתק. שלחו אותו בצ׳אט לבוט, או באימייל אל '+WEM+' ':'לא הצלחתי להעתיק – נפתח מייל אל '+WEM+' ';
+  const m=document.createElement('a');m.href=a.href;m.textContent='פתיחת מייל';el.appendChild(m);el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,7000);}
+function wcopy(t){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok;}catch(e){return false;}}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.wadd');if(!a)return;const t=a.dataset.w;
+  if(navigator.clipboard&&window.isSecureContext){e.preventDefault();navigator.clipboard.writeText(t).then(()=>wtoast(true,a),()=>{if(wcopy(t))wtoast(true,a);else{wtoast(false,a);location.href=a.href;}});}
+  else if(wcopy(t)){e.preventDefault();wtoast(true,a);}   /* else: the mailto: href opens as the fallback */
+});
+// header
+CFG.cols.forEach(([k,l,kind])=>{const th=document.createElement('th');th.textContent=l;if(kind!=='link'&&kind!=='img')th.dataset.k=k;if(kind==='img')th.className='im';hd.appendChild(th);});
+// rows (built once; filter values in data-f-<key>)
+const TR=R.map((r,i)=>{const tr=document.createElement('tr');tr.dataset.i=i;if(r.nwk)tr.dataset.nw=r.nwk;
+  CFG.filters.forEach(([k])=>tr.setAttribute('data-f-'+k,N(r[k])));
+  CFG.cols.forEach(([k,l,kind])=>{const td=document.createElement('td');
+    if(kind==='link'){const a=document.createElement('a');a.href=r[k];a.target='_blank';a.textContent='לפריט';td.appendChild(a);}
+    else if(kind==='img'){td.className='im';const u=String(r[k]??'').trim();const th=String(r.th??'').trim();
+      if(/^https?:\/\//i.test(u)||th){const a=document.createElement('a');if(LK&&r[LK])a.href=r[LK];a.target='_blank';
+        const im=document.createElement('img');im.loading=i<24?'eager':'lazy';im.decoding='async';im.width=64;im.height=64;im.alt='';/* aspect hint only; CSS sizes it */
+        im.referrerPolicy='no-referrer';im.style.objectFit='contain';
+        // 28.10.2026: sources = same-origin thumbnail (r.th, if any) then the original URL; a failed original is retried once after 1.5 s
+        // (a transient error used to blank the cell for good); still failing -> small 'אין תמונה' link
+        const srcs=[];if(th)srcs.push(th);if(/^https?:\/\//i.test(u))srcs.push(u);let si=0;
+        im.onerror=()=>{if(++si<srcs.length){im.src=srcs[si];}
+          else if(u&&!im.dataset.r){im.dataset.r='1';setTimeout(()=>{im.removeAttribute('src');im.src=u;},1500);}
+          else{im.remove();a.textContent='אין תמונה';a.className='noimg';a.title=u||th;}};im.src=srcs[0];
+        a.appendChild(im);td.appendChild(a);}}
+    else td.textContent=kind==='pct'?(r[k]+'%'):(r[k]??'');
+    if(k===CFG.nk&&r.nw){const b=document.createElement('span');b.className='nb'+(r.nwk==='price'?' pr':'');b.textContent=r.nw;td.prepend(b);}
+    if(k===CFG.wk)td.appendChild(wadd(r));
+    tr.appendChild(td);});
+  tb.appendChild(tr);return tr;});
+// filter groups
+const F=document.getElementById('filters');
+CFG.filters.forEach(([k,label])=>{
+  const fs=document.createElement('fieldset');fs.dataset.group=k;
+  const lg=document.createElement('legend');lg.textContent=label;fs.appendChild(lg);
+  // 22.10.2026: nothing checked = whole group shown; checking values = show only those (a click SELECTS, never removes)
+  const none=document.createElement('button');none.type='button';none.className='gbtn';none.textContent='הצג הכל';none.dataset.act='none';
+  fs.appendChild(none);
+  const box=document.createElement('div');box.className='opts';fs.appendChild(box);
+  const counts=new Map();R.forEach(r=>{const v=N(r[k]);counts.set(v,(counts.get(v)||0)+1);});
+  [...counts.keys()].sort((a,b)=>a.localeCompare(b,'he')).forEach(v=>{
+    const lab=document.createElement('label');const cb=document.createElement('input');
+    cb.type='checkbox';cb.checked=false;cb.dataset.group=k;cb.value=v;
+    lab.appendChild(cb);const sp=document.createElement('span');sp.textContent=' '+v+' ('+counts.get(v)+')';lab.appendChild(sp);lab.dataset.v=v;box.appendChild(lab);});
+  none.onclick=()=>{box.querySelectorAll('input').forEach(c=>c.checked=false);draw();};
+  F.appendChild(fs);});
+function draw(){
+  const on={};CFG.filters.forEach(([k])=>on[k]=new Set());
+  document.querySelectorAll('#filters input[type=checkbox]').forEach(c=>{if(c.checked)on[c.dataset.group].add(N(c.value));});
+  const m=parseFloat(md.value)||0;let shown=0;const qv=N(qbox.value).toLowerCase();
+  // base = min-discount AND price range AND 'רק חדש' AND search; the checkbox groups are ANDed on top (and cascade from this base)
+  const base=R.map((r,i)=>(+r[CFG.pk]||0)>=m&&priceOk(i)&&!(NWM==='new'&&!r.nw)&&(!qv||TXT[i].includes(qv)));
+  TR.forEach(tr=>{const r=R[+tr.dataset.i];
+    // AND across groups, OR within a group, exact match on normalised value
+    const ok=base[+tr.dataset.i]&&CFG.filters.every(([k])=>!on[k].size||on[k].has(tr.getAttribute('data-f-'+k)));
+    tr.hidden=!ok;if(ok)shown++;});
+  // cascading facets (22.10.2026): each group lists only values present among rows matching all OTHER groups (+min%/new);
+  // a group with nothing checked is ignored for the other groups' counts
+  const act=CFG.filters.map(([k])=>k).filter(k=>on[k].size>0);
+  CFG.filters.forEach(([k])=>{const cnts=new Map();
+    TR.forEach(tr=>{const i=+tr.dataset.i;if(!base[i])return;if(!act.every(g=>g===k||on[g].has(tr.getAttribute('data-f-'+g))))return;
+      const v=tr.getAttribute('data-f-'+k);cnts.set(v,(cnts.get(v)||0)+1);});
+    document.querySelectorAll('#filters fieldset[data-group="'+CSS.escape(k)+'"] label').forEach(lab=>{const c=cnts.get(lab.dataset.v)||0;
+      lab.hidden=c===0&&!lab.firstChild.checked;lab.lastChild.textContent=' '+lab.dataset.v+' ('+c+')';});});
+  // live counts on both mode buttons: what each mode WOULD show under all the other filters
+  if(nwmode){const b2=R.map((r,i)=>(+r[CFG.pk]||0)>=m&&priceOk(i)&&(!qv||TXT[i].includes(qv)));let na=0,nn=0;
+    TR.forEach(tr=>{const i=+tr.dataset.i;
+      if(b2[i]&&CFG.filters.every(([k])=>!on[k].size||on[k].has(tr.getAttribute('data-f-'+k)))){na++;if(R[i].nw)nn++;}});
+    nwmode.querySelector('[data-mode=all]').textContent='הכל ('+na+')';
+    nwmode.querySelector('[data-mode=new]').textContent='חדשים ('+nn+')';}
+  cnt.textContent='מוצגים '+shown+' מתוך '+R.length+' פריטים'
+    +(nwmode?' · '+NW_TOT+' חדשים מתוך '+R.length+' בדוח':'');
+  cnt.dataset.shown=shown;cnt.dataset.newtot=NW_TOT;cnt.dataset.mode=NWM;
+}
+let sk=null,sd=1;
+hd.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{if(Date.now()-dragT<500)return;sd=sk===th.dataset.k?-sd:1;sk=th.dataset.k;
+  TR.slice().sort((x,y)=>{const a=R[+x.dataset.i][sk],b=R[+y.dataset.i][sk];
+    if(typeof a==='number'&&typeof b==='number')return(a-b)*sd;return String(a).localeCompare(String(b),'he')*sd;}).forEach(tr=>tb.appendChild(tr));});
+
+// column widths: drag handle on each header's inline-end edge (Pointer Events: mouse + touch), persisted per report kind
+const RTL=getComputedStyle(hd).direction==='rtl',IK=(CFG.cols.find(c=>c[2]==='img')||[])[0],IMW=72;
+const WK=k=>'rw:'+location.pathname.replace(/\d{4}-\d\d-\d\d/,'')+':'+k;
+const LS={get:k=>{try{return localStorage.getItem(WK(k));}catch(e){return null;}},
+  set:(k,v)=>{try{v==null?localStorage.removeItem(WK(k)):localStorage.setItem(WK(k),String(v));}catch(e){}}};
+const TH={},isl=document.getElementById('isl');let dragT=0;
+function setW(k,w,save,lo){const th=TH[k];if(!th)return;const isI=k===IK;
+  // lo: the drag's start width, so a column already wider than the cap never snaps narrower
+  if(w!=null)w=Math.round(Math.max(40,Math.min(Math.max(isI?420:1200,lo||0),w)));
+  if(isI){if(w==null)tb.parentNode.style.removeProperty('--imw');else tb.parentNode.style.setProperty('--imw',w+'px');
+    isl.value=w==null?IMW:w;}
+  else th.style.width=th.style.minWidth=w==null?'':w+'px';
+  if(save)LS.set(k,w);}
+CFG.cols.forEach(([k],i)=>{const th=hd.children[i];TH[k]=th;
+  const h=document.createElement('span');h.className='rz';h.title='גרירה לשינוי רוחב, לחיצה כפולה לאיפוס';th.appendChild(h);
+  let sx=0,sw=0,cur=null,on=false;
+  h.addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();on=true;cur=null;sx=e.clientX;
+    sw=th.getBoundingClientRect().width;try{h.setPointerCapture(e.pointerId);}catch(_){}});
+  h.addEventListener('pointermove',e=>{if(!on)return;const dx=e.clientX-sx;if(cur==null&&Math.abs(dx)<3)return;
+    cur=sw+(RTL?-dx:dx);setW(k,cur,false,sw);});
+  const end=()=>{if(!on)return;on=false;if(cur!=null){dragT=Date.now();setW(k,cur,true,sw);}};
+  h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end);h.addEventListener('lostpointercapture',end);
+  h.addEventListener('click',e=>e.stopPropagation());
+  h.addEventListener('dblclick',e=>{e.stopPropagation();dragT=Date.now();setW(k,null,true);});
+  const v=parseFloat(LS.get(k));if(v>0)setW(k,v,false,v);});
+document.getElementById('rwreset').onclick=()=>CFG.cols.forEach(([k])=>setW(k,null,true));
+if(IK){document.getElementById('imctl').hidden=false;
+  isl.addEventListener('input',()=>setW(IK,+isl.value,true));
+  document.querySelectorAll('#imctl button[data-px]').forEach(b=>b.onclick=()=>setW(IK,+b.dataset.px,true));}
+
+// 'מה חדש היום' header (05.11.2026): quick toggles + a 'new first' ordering, so a day with real changes
+// looks different at a glance instead of opening on the same rows as yesterday.
+const wnonly=document.getElementById('wnonly'),wnall=document.getElementById('wnall'),nwfirst=document.getElementById('nwfirst');
+// 09.11.2026: these drive the same #nwmode toggle (one mechanism, no conflicting state)
+if(wnonly)wnonly.onclick=()=>{setNW('new');draw();cnt.scrollIntoView({behavior:'smooth',block:'center'});};
+if(wnall)wnall.onclick=()=>{setNW('all');
+  document.querySelectorAll('#filters input[type=checkbox]').forEach(c=>c.checked=false);
+  md.value=CFG.md;pmin.value='';pmax.value='';qbox.value='';draw();};
+if(nwfirst)nwfirst.onclick=()=>{sk=null;const rk=r=>r.nwk==='new'?0:r.nwk==='price'?1:2;
+  TR.slice().sort((x,y)=>{const a=R[+x.dataset.i],b=R[+y.dataset.i];
+    return rk(a)-rk(b)||((+b[CFG.pk]||0)-(+a[CFG.pk]||0));}).forEach(tr=>tb.appendChild(tr));};
+
+const dr=e=>{if(!(e.target.closest&&e.target.closest('#tools')))draw();};
+document.addEventListener('change',dr);document.addEventListener('input',dr);
+draw();
+</script></html>
